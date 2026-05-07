@@ -1,1 +1,1 @@
-# ghostcd
+# ghostc
